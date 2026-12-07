@@ -1,0 +1,13 @@
+# Extra options for DualGlide (lines starting with # are ignored).
+# Where the phone screen sits next to your Mac screen: right, left, bottom or top.
+--side right
+# Add --no-align on its own line to enter at the corner instead of matching the height.
+# Phone pointer colour (needs Android 15+): black, green, yellow, pink or blue. Remove the # to use.
+# --pointer-color blue
+# --pointer-outline white
+# The Mac keyboard is forwarded to the phone while the mouse is on the phone. Command acts as Ctrl there
+# (so Cmd+C / Cmd+V copy and paste). Use --cmd-as meta for a real Windows/Meta key, or --no-keyboard to turn it off.
+# --cmd-as meta
+# --no-keyboard
+# The clipboard is shared automatically: copy on the Mac, cross to the phone, paste; copy on the phone, come back, paste.
+# --no-clipboard
